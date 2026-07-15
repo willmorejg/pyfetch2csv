@@ -1,0 +1,18 @@
+site_name: pyfetch2csv
+site_description: A desktop GUI for running read-only SQL and exporting results to CSV/Excel.
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: indigo
+
+nav:
+  - Home: index.md
+  - Configuration: configuration.md
+  - Usage: usage.md
+  - Development: development.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.highlight
+  - pymdownx.superfences
